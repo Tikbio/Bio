@@ -1,0 +1,185 @@
+/* CSS Reset & Basic Setup */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    background-color: #121212;
+    /* TikTok Dark Background */
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    background-color: #121212;
+}
+
+/* Icon & Header */
+.icon-container {
+    margin-bottom: 24px;
+    opacity: 0.9;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.message {
+    font-size: 16px;
+    color: #a8a8a8;
+    /* Subtext color */
+    line-height: 1.5;
+    margin-bottom: 32px;
+}
+
+.message strong {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* Copy Section */
+.copy-section {
+    display: flex;
+    align-items: center;
+    background-color: #1f1f1f;
+    /* Slightly lighter input bg */
+    border-radius: 8px;
+    padding: 8px;
+    margin-bottom: 24px;
+    border: 1px solid #333;
+}
+
+#link-input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: #a8a8a8;
+    font-size: 14px;
+    padding: 8px;
+    outline: none;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.primary-btn {
+    background-color: #FE2C55;
+    /* TikTok Red */
+    border: none;
+    border-radius: 4px;
+    /* TikTok uses slightly rounded buttons */
+    color: white;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.2s;
+}
+
+.primary-btn:active {
+    background-color: #E0284D;
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+}
+
+.secondary-btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: #2F2F2F;
+    /* Dark secondary button */
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.secondary-btn:hover {
+    background-color: #3f3f3f;
+}
+
+.secondary-btn:active {
+    background-color: #252525;
+}
+
+.secondary-btn img {
+    width: 20px;
+    height: 20px;
+}
+
+/* Tablet/Desktop Optimizations */
+@media (min-width: 768px) {
+    .container {
+        max-width: 480px;
+        /* Slightly wider on tablets */
+        padding: 40px;
+        background-color: #1a1a1a;
+        /* Subtle separation card effect */
+        border-radius: 16px;
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    .title {
+        font-size: 28px;
+    }
+}
+
+/* Small Screen Optimizations */
+@media (max-width: 360px) {
+    .action-buttons {
+        flex-direction: column;
+    }
+
+    .secondary-btn {
+        width: 100%;
+    }
+}
+
+/* Toast */
+.toast {
+    position: fixed;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    opacity: 1;
+    transition: opacity 0.3s, transform 0.3s;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.toast.hidden {
+    opacity: 0;
+    transform: translateX(-50%) translateY(20px);
+    pointer-events: none;
+}

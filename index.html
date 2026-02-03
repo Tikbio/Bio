@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Open in Browser</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="icon-container">
+            <!-- TikTok-style generic browser icon or lock icon -->
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M2 12H22" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 2C14.5013 4.73835 15.9228 8.29203 16 12C15.9228 15.708 14.5013 19.2616 12 22C9.49872 19.2616 8.07725 15.708 8 12C8.07725 8.29203 9.49872 4.73835 12 2Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+        
+        <h1 class="title">Open in Browser</h1>
+        <p class="message">
+            For the best experience, please copy the link below and open it in <strong>Safari</strong> or <strong>Chrome</strong>.
+        </p>
+
+        <!-- Copy Section -->
+        <div class="copy-section">
+            <input type="text" id="link-input" readonly value="Loading..." />
+            <button id="copy-btn" class="primary-btn">
+                <span>Copy Link</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+            </button>
+        </div>
+
+        <div id="copy-feedback" class="toast hidden">Link Copied!</div>
+
+        <!-- Direct Open Buttons -->
+        <div class="action-buttons">
+            <a id="chrome-btn" href="#" class="secondary-btn">
+                <img src="https://cdnjs.cloudflare.com/ajax/libs/simple-icons/8.0.0/googlechrome.svg" alt="Chrome" style="filter: invert(1);">
+                Open in Chrome
+            </a>
+            <a id="safari-btn" href="#" class="secondary-btn">
+                <!-- Using a generic Safari-like compass icon since official simple-icons safari exists -->
+                <img src="https://cdnjs.cloudflare.com/ajax/libs/simple-icons/8.0.0/safari.svg" alt="Safari" style="filter: invert(1);">
+                Open in Safari
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
